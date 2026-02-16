@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página 1</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(135deg, #0d1b2a, #1e3c72); /* azul escuro predominante */
+      color: #f0f8ff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .carta {
+      width: 250px;
+      height: 350px;
+      background-color: #2a5298; /* azul médio */
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .lock {
+      font-size: 60px;
+      color: #f0f8ff;
+    }
+
+    .caption {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      margin-top: 10px;
+      padding: 12px 24px;
+      background-color: #1e90ff;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #4682b4;
+    }
+  </style>
+</head>
+<body>
+  <div class="carta">
+    <div class="lock">🔒</div>
+  </div>
+  <div class="caption">A carta está trancada... você quer tentar abrir?</div>
+  <button class="btn" onclick="location.href='pagina2.html'">Continuar</button>
+</body>
+</html>

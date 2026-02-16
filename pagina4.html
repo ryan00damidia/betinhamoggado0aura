@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página 4</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(135deg, #0d1b2a, #1e3c72); /* azul escuro predominante */
+      color: #f0f8ff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .carta {
+      background-color: rgba(255, 255, 255, 0.08); /* leve contraste translúcido */
+      padding: 40px;
+      border-radius: 12px;
+      max-width: 700px;
+      line-height: 1.8;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+      font-size: 18px;
+      color: #f0f8ff;
+      border: 1px solid #2a5298; /* detalhe em azul médio */
+    }
+
+    .btn {
+      margin-top: 30px;
+      padding: 12px 28px;
+      background-color: #2a5298;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #4682b4;
+    }
+
+    .revelacao {
+      margin-top: 25px;
+      font-size: 20px;
+      font-weight: bold;
+      display: none;
+      opacity: 0;
+      color: #87cefa; /* azul claro para contraste */
+    }
+
+    /* Animação fade in */
+    .fade-in {
+      animation: fadeIn 1.5s ease-in-out forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="carta">
+    <p><strong>Meu Amor.</strong></p>
+    <p>
+      Eu queria te agradecer pela pessoa que você é. Eu te amo tanto que meu peito sente falta de ar só de tocar no seu nome. 
+      Eu amo quando você fala que me ama, parece que o mundo se ilumina. Amo quando eu vejo seus olhos e, de alguma forma, 
+      me encontro nas minhas próprias confusões.
+    </p>
+    <p>
+      Você é minha alegria, meu porto seguro e o motivo de cada sorriso que eu dou. Você é a razão mais bonita da minha vida, 
+      e é com você que eu quero dividir meus dias, meus medos e meus sonhos. Não porque eu precise de alguém para me completar, 
+      mas porque estar com você faz tudo ter mais sentido.
+    </p>
+    <p>
+      Eu não sei explicar em palavras o tamanho do que sinto, mas sei que é verdadeiro, sei que é nosso, e sei que é infinito. 
+      Eu não sei o que dizer, ou fazer para demonstrar meu amor por você, porque tudo parece pequeno perto do que eu sinto. 
+      Mas eu sei que cada gesto meu, cada olhar e cada silêncio carrega você dentro.
+    </p>
+    <p>
+      Nietzsche dizia que “o amor é o estado no qual o homem vê as coisas muito mais como elas não são do que como elas são”. 
+      E eu penso nisso quando estou com você: porque você muda o mundo, muda a forma como eu enxergo tudo. 
+      Com você, até o que é difícil parece suportável, até o que é simples se torna especial.
+    </p>
+    <p>
+      E Santo Agostinho dizia que “a medida do amor é amar sem medida”. E é exatamente isso que eu vivo ao seu lado, 
+      um amor que não cabe em fronteiras, que não se limita ao que é fácil ou ao que é bonito, mas que se estende até os momentos difíceis, 
+      até os silêncios, até os detalhes que só nós conhecemos. Amar você é não ter medida, é transbordar, 
+      é sentir que cada instante juntos é maior do que qualquer palavra que eu possa escrever.
+    </p>
+    <p>
+      O meu amor não é uma promessa vazia, é uma escolha diária, e eu escolho você, sempre, sem medida, sem fim.
+    </p>
+  </div>
+
+  <button class="btn" onclick="mostrarRevelacao()">Revelar</button>
+
+  <div class="revelacao" id="revelacao">
+    <p>Eu sei que já somos namorados, porém quero oficializar...</p>
+    <p><strong>Minha Princesa, quer namorar comigo?</strong> 💙</p>
+  </div>
+
+  <script>
+    function mostrarRevelacao() {
+      const revelacao = document.getElementById('revelacao');
+      revelacao.style.display = 'block';
+      revelacao.classList.add('fade-in');
+    }
+  </script>
+</body>
+</html>

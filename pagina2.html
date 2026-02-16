@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta e Chave</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(135deg, #0d1b2a, #1e3c72); /* azul escuro predominante */
+      color: #f0f8ff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .carta {
+      width: 220px;
+      height: 320px;
+      background-color: #2a5298;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+      margin-bottom: 20px;
+    }
+
+    .lock {
+      font-size: 50px;
+      color: #f0f8ff;
+      position: absolute;
+      top: 20px;
+      right: 20px;
+    }
+
+    .key {
+      font-size: 60px;
+      margin-top: 10px;
+      animation: moveKey 4s ease-in-out forwards;
+    }
+
+    @keyframes moveKey {
+      0% { transform: translateX(0); opacity: 1; }
+      40% { transform: translateX(50px); opacity: 1; }
+      80% { transform: translateX(150px); opacity: 1; }
+      100% { transform: translateX(300px); opacity: 0; } /* chave "foge" */
+    }
+
+    .caption {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .btn {
+      margin-top: 30px;
+      padding: 12px 24px;
+      background-color: #1e90ff;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #4682b4;
+    }
+  </style>
+</head>
+<body>
+  <div class="carta">
+    <div class="lock">🔒</div>
+  </div>
+  <div class="key">🔑</div>
+  <div class="caption">A chave fugiu... mas você ainda pode abrir!</div>
+  <button class="btn" onclick="location.href='pagina3.html'">Continuar</button>
+</body>
+</html>
